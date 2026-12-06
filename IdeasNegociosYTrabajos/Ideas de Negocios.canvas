@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"582b7dae49edf37c","x":-300,"y":-200,"width":250,"height":60,"type":"text","text":"Animaciones"},
+		{"id":"df860e8d17342140","type":"text","text":"Automatización de viviendas","x":40,"y":120,"width":250,"height":60},
+		{"id":"a5c14c15d740f2b5","type":"text","text":"Sonido, tarimas y eventos","x":40,"y":-200,"width":250,"height":60},
+		{"id":"03fdec4da2bded86","type":"text","text":"Cattering","x":-300,"y":120,"width":250,"height":60},
+		{"id":"f9f646bcfb8e5420","type":"text","text":"3D e ingenieria","x":-120,"y":-40,"width":250,"height":60}
+	],
+	"edges":[]
+}

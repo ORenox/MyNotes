@@ -43,6 +43,7 @@ Una vez que termine la instalación del paso anterior, el sistema ya tendrá la 
 ```bash
 sudo pacman -S lib32-pcre2
 ```
+--- 
 
 # configuración
 
@@ -54,9 +55,35 @@ sudo systemctl enable --now libvirtd
 Para poder gestionar tus máquinas virtuales sin que te pida contraseña de administrador (`sudo`) a cada rato, añade tu usuario al grupo de virtualización:
 
 sudo usermod -aG libvirt $(whoami)
-
-
-
 ```
+---
 
+# Configurar la red
 
+Configurar la red en Virt-Manager
+
+Al volver a iniciar sesión, busquemos el programa.
+
+1. Abre el lanzador de aplicaciones de CachyOS y busca **"Gestor de máquinas virtuales"** (o ejecuta `virt-manager` en la terminal).
+2. Al abrirse, verás una ventana que dice `QEMU/KVM`. Si te dice "Desconectado", haz clic derecho sobre `QEMU/KVM` y selecciona **Conectar**.
+3. Necesitamos encender la red virtual para que Kali tenga internet. Ve al menú superior: **Editar** -> **Detalles de la conexión**.
+4. Ve a la pestaña **Redes virtuales**. Verás una red llamada `default`.
+5. Si tiene un icono de "Play" (activada), vas bien. Si no, haz clic en el botón de **Play** abajo a la izquierda para encenderla, y asegúrate de marcar la casilla **"Iniciar al arrancar"** para que no tengas que hacer esto nunca más. Cierra esa ventana.
+
+---
+
+# Crear la máquina virtual
+
+Crear la Máquina Virtual de Kali
+
+1. En la ventana principal de Virt-Manager, haz clic en el monitor con una luz brillante arriba a la izquierda (**Crear nueva máquina virtual**).
+2. **Paso 1:** Selecciona _Medio de instalación local (imagen ISO)_ y dale a _Adelante_.
+3. **Paso 2:** Haz clic en _Explorar..._, luego en _Explorar localmente_ y busca el archivo `.iso` de Kali Linux que descargamos en la Fase 1. Abajo, desmarca la casilla "Detectar automáticamente..." y en el buscador escribe `kali` o selecciona `Generic Linux 2022` (o la versión más reciente que te aparezca). Dale a _Adelante_.
+
+4. **Paso 3 (RAM y CPU):** Asígnale recursos. Kali funciona bien con **4096 MB (4 GB) de RAM** y **2 o 4 núcleos de CPU**. Dale a _Adelante_.
+5. **Paso 4 (Almacenamiento):** Asígnale el tamaño del disco duro virtual. Con **25 GB o 30 GB** tendrás espacio de sobra para instalar muchas herramientas. Dale a _Adelante_.
+6. **Paso 5 (Finalizar):** Ponle un nombre (por ejemplo, `Kali-Linux`). Asegúrate de que en _Selección de red_ diga `Virtual network 'default' : NAT`. Haz clic en **Finalizar**.
+
+Se abrirá una pantalla negra que es la "pantalla" de tu nueva computadora virtual y arrancará el instalador de Kali.
+
+---

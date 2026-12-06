@@ -1,0 +1,11 @@
+
+|Protocolo|Tipo / Estándar|Medio Físico|Velocidad Típica|Fabricante / Consorcio|Características Principales|Uso Típico|
+|---|---|---|---|---|---|---|
+|**PROFINET**|Ethernet Industrial|Cable Ethernet (Cat5e/6) o Fibra Óptica|100 Mbps - 1 Gbps|Siemens / PI|Comunicación en tiempo real (RT/IRT), topología flexible y diagnóstico avanzado.|Automatización de fábricas, líneas de producción y control de movimiento.|
+|**EtherNet/IP**|Ethernet Industrial|Cable Ethernet (Cat5e/6) o Fibra Óptica|100 Mbps - 1 Gbps|Rockwell (Allen-Bradley) / ODVA|Usa el protocolo CIP sobre TCP/UDP; compatible con hardware de red estándar.|Manufactura general, control de procesos y redes corporativas-planta.|
+|**Modbus TCP/IP**|Ethernet Industrial|Cable Ethernet (Cat5e/6)|10 / 100 Mbps|Abierto (Modicon / Modbus Org.)|Muy ligero, fácil de implementar, arquitectura cliente-servidor sin tiempo real estricto.|Conexión básica entre PLCs de distintas marcas, pantallas HMI y sistemas SCADA.|
+|**EtherCAT**|Ethernet Industrial|Cable Ethernet (Cat5e/6)|100 Mbps (Full Duplex)|Beckhoff / ETG|Procesamiento de tramas "al vuelo" con latencia mínima y sincronización de nanosegundos.|Robótica, máquinas CNC y control multieje de alta precisión.|
+|**Modbus RTU**|Bus de Campo Serial|RS-485 (Par trenzado) o RS-232|9.6 kbps - 115.2 kbps|Abierto (Modicon)|Arquitectura Maestro-Esclavo, muy económico, resistente al ruido eléctrico hasta 1200 m.|Lectura de medidores de energía, variadores de frecuencia y sensores remotos.|
+|**PROFIBUS DP**|Bus de Campo Serial|RS-485 (Cable violeta apantallado)|9.6 kbps - 12 Mbps|Siemens / PI|Determinista y muy robusto; requiere resistencias terminadoras en los extremos del bus.|Comunicación cíclica rápida entre PLC y periferia descentralizada (E/S remotas).|
+|**CANopen**|Bus de Campo Serial|Par trenzado (ISO 11898)|10 kbps - 1 Mbps|CiA (CAN in Automation)|Basado en mensajes con prioridad, alta inmunidad a interferencias electromagnéticas.|Maquinaria pesada, vehículos industriales, ascensores y equipos médicos.|
+|**OPC UA**|Arquitectura M2M / IIoT|Ethernet (TCP/IP, HTTPS)|Depende de la red (100 Mbps+)|OPC Foundation|Independiente de plataforma, modelo de datos orientado a objetos y cifrado nativo (seguro).|Integración vertical (PLC a SCADA, ERP, MES o la nube) entre equipos multimarca.|

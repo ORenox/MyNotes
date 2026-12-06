@@ -11,14 +11,17 @@
             "id": "5ef4a40e1375235b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Candidate key vs Super key.md",
-                "mode": "source",
-                "source": false
+                "file": "AbdulBari/Algoritmos Canvas.canvas",
+                "viewState": {
+                  "x": 3453.796902827646,
+                  "y": 670.3832641407533,
+                  "zoom": -1.7297659416660056
+                }
               },
-              "icon": "lucide-file",
-              "title": "Candidate key vs Super key"
+              "icon": "lucide-layout-dashboard",
+              "title": "Algoritmos Canvas"
             }
           }
         ]
@@ -80,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 232.59375
   },
   "right": {
     "id": "95b9a4ed4a43d16e",
@@ -184,32 +187,42 @@
   },
   "active": "5ef4a40e1375235b",
   "lastOpenFiles": [
-    "ClasesProgra/Bienvenido.md",
-    "ClasesProgra",
-    "GIT.md",
     "Candidate key vs Super key.md",
-    "Puertos.md",
-    "PY HOLE.md",
+    "Comandos para inspeccionar discos.md",
+    "Configurar Atajos de Teclado.md",
+    "Credenciales.md",
     "DOCKER.md",
     "EFI.md",
+    "GIT.md",
+    "Pasted image 20261108152232.png",
+    "Pasted image 20261108152318.png",
+    "Pasted image 20261108152429.png",
+    "Protocolos Industriales de comunicación.md",
+    "Puertos.md",
+    "Que es el EC.md",
     "RUST.md",
+    "WEBTOP.md",
+    "PY HOLE.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/Montar interfaz ip en linux.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/Ejercicio con SSH.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/Comandos para administrar servidores.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/awk.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/0.0.0.0.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/¿Cuántos puertos existen?.md",
+    "AbdulBari/Análisis de Algoritmos/Decreasing Functions.md",
+    "ClasesProgra/Bienvenido.md",
+    "ClasesProgra",
     "Pasted image 20260810213739.png",
     "Pasted image 20260810213424.png",
     "Pasted image 20260810213339.png",
     "Pasted image 20260810213314.png",
     "Pasted image 20260810213302.png",
-    "Configurar Atajos de Teclado.md",
     "Sin nombre 1",
-    "Comandos para inspeccionar discos.md",
-    "WEBTOP.md",
     "Sin nombre",
     "Introducción a Rust.md",
-    "Que es el EC.md",
-    "Credenciales.md",
     "Util/Tablet como pizarra virtual.md",
     "Util/Cambiar fondo de pantalla.md",
     "Util/Comandos para fan(Ventilador).md",
-    "Util/Cambiar Fuente.md",
     "Util"
   ]
 }

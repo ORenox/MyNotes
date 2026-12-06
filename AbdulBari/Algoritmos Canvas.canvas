@@ -1,14 +1,12 @@
 {
 	"nodes":[
 		{"id":"fd9a42c2c1607beb","type":"group","ratio":1.7777777777777777,"x":-880,"y":-520,"width":960,"height":540,"label":"Master Theorem"},
-		{"id":"54330a3fb1a80d7a","type":"file","file":"Imagenes/Pasted image 20260915124748.png","x":1860,"y":294,"width":458,"height":139},
-		{"id":"d96774ee6efebbbc","type":"file","file":"Imagenes/Pasted image 20260915124817.png","x":1860,"y":506,"width":460,"height":136},
-		{"id":"6079b43b9ecd7ac4","type":"file","file":"Imagenes/Pasted image 20260915124839.png","x":1860,"y":674,"width":459,"height":128},
-		{"id":"d795a209f45f87d9","type":"file","file":"Implementación Algoritmos en C/Sorting/MergeSort/MergeSort.md","x":1800,"y":1040,"width":540,"height":480},
-		{"id":"0a2cc63a98a496b4","type":"file","file":"Implementación Algoritmos en C/Sorting/InsertionSort/InsertionSort.md","x":1270,"y":1040,"width":470,"height":400},
+		{"id":"8a478d127387ecaa","type":"file","file":"Imagenes/Pasted image 20260915122843.png","x":601,"y":360,"width":498,"height":160},
+		{"id":"beba2fab42fc1903","type":"file","file":"Imagenes/Pasted image 20260915123005.png","x":601,"y":560,"width":498,"height":194},
 		{"id":"3ae9a455c63b24b0","type":"file","file":"Análisis de Algoritmos/Master Theorem for dividing functionS.md","x":-820,"y":-420,"width":400,"height":380},
 		{"id":"efaf73d7d6ac5dfc","type":"file","file":"Análisis de Algoritmos/Master Theorem for decrasing functions.md","x":-360,"y":-300,"width":400,"height":260},
 		{"id":"ae48653eb0add283","type":"file","file":"Análisis de Algoritmos/Resumen Análisis de algoritmos.md","x":-260,"y":-490,"width":200,"height":140},
+		{"id":"f5b7496ae79b3768","type":"file","file":"Imagenes/Pasted image 20260915123753.png","x":1235,"y":360,"width":470,"height":146},
 		{
 			"id":"80f1ea22c84eb37b",
 			"type":"text",
@@ -19,54 +17,41 @@
 			"width":260,
 			"height":60
 		},
-		{"id":"f5b7496ae79b3768","type":"file","file":"Imagenes/Pasted image 20260915123753.png","x":1235,"y":360,"width":470,"height":146},
-		{"id":"18bf24e7e24a972a","type":"file","file":"Imagenes/Pasted image 20260915123821.png","x":1235,"y":598,"width":470,"height":140},
-		{
-			"id":"ce63daf3a268aeb8",
-			"type":"text",
-			"text":"Insertion Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":1340,
-			"y":200,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"f7cc973398153946",
-			"type":"text",
-			"text":"Merge Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":1960,
-			"y":180,
-			"width":260,
-			"height":60
-		},
-		{"id":"4280905e6d0cfc68","type":"file","file":"Imagenes/Pasted image 20260915123854.png","x":1235,"y":793,"width":470,"height":126},
-		{"id":"8a478d127387ecaa","type":"file","file":"Imagenes/Pasted image 20260915122843.png","x":601,"y":360,"width":498,"height":160},
-		{"id":"beba2fab42fc1903","type":"file","file":"Imagenes/Pasted image 20260915123005.png","x":601,"y":560,"width":498,"height":194},
-		{
-			"id":"29e1a65d9fa73c10",
-			"type":"text",
-			"text":"Quick Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":720,
-			"y":200,
-			"width":260,
-			"height":60
-		},
-		{"id":"d3f94779c9a188e5","type":"file","file":"Implementación Algoritmos en C/Sorting/QuickSort/QuickSort.md","x":650,"y":900,"width":400,"height":400},
-		{
-			"id":"99df536ba33c7ddd",
-			"type":"text",
-			"text":"Bit Manipulation",
-			"styleAttributes":{"textAlign":"center"},
-			"x":1040,
-			"y":-1080,
-			"width":260,
-			"height":60
-		},
 		{"id":"48fc974154167c64","type":"file","file":"Imagenes/WhenUseBinarySearch.png","x":-530,"y":400,"width":465,"height":120},
 		{"id":"9765c179485369c9","type":"file","file":"Imagenes/Pasted image 20260915115445.png","x":-530,"y":560,"width":464,"height":165},
+		{"id":"18bf24e7e24a972a","type":"file","file":"Imagenes/Pasted image 20260915123821.png","x":1235,"y":598,"width":470,"height":140},
+		{"id":"d3f94779c9a188e5","type":"file","file":"Implementación Algoritmos en C/Sorting/QuickSort/QuickSort.md","x":650,"y":900,"width":400,"height":400},
+		{
+			"id":"7b117623e2730b27",
+			"type":"text",
+			"text":"Strassen Matrix multiplication",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-795,
+			"y":2000,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"d67ee1b325ec5628",
+			"type":"text",
+			"text":"$$O(n^{2.81})$$",
+			"styleAttributes":{},
+			"x":-795,
+			"y":2100,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"2089fb5f5cbb2b91",
+			"type":"text",
+			"text":"Divide and Conquer",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-430,
+			"y":1740,
+			"width":260,
+			"height":60
+		},
+		{"id":"17a8be8bd66e4b8b","type":"file","file":"Implementación Algoritmos en C/Strassen Matrix multiplication/Strassen Matrix Multiplication.md","x":-820,"y":2220,"width":400,"height":400},
 		{
 			"id":"cf35cf1cf61dcfff",
 			"type":"text",
@@ -89,6 +74,129 @@
 			"width":260,
 			"height":60
 		},
+		{"id":"0a2cc63a98a496b4","type":"file","file":"Implementación Algoritmos en C/Sorting/InsertionSort/InsertionSort.md","x":1270,"y":1040,"width":470,"height":400},
+		{"id":"4280905e6d0cfc68","type":"file","file":"Imagenes/Pasted image 20260915123854.png","x":1235,"y":793,"width":470,"height":126},
+		{
+			"id":"306ab9c491565839",
+			"type":"text",
+			"text":"Greedy",
+			"styleAttributes":{"textAlign":"center"},
+			"x":1460,
+			"y":1720,
+			"width":260,
+			"height":60
+		},
+		{"id":"d7922db2ca223a94","type":"file","file":"Implementación Algoritmos en C/Sorting/Radix Sort/Radix Sort.md","x":4260,"y":1040,"width":593,"height":560},
+		{"id":"788c7a88a5bf67a0","type":"file","file":"Imagenes/Pasted image 20260916110134.png","x":3640,"y":280,"width":498,"height":153},
+		{"id":"4d478111b331c62a","type":"file","file":"Imagenes/Pasted image 20260916110231.png","x":3640,"y":536,"width":497,"height":151},
+		{"id":"d795a209f45f87d9","type":"file","file":"Implementación Algoritmos en C/Sorting/MergeSort/MergeSort.md","x":1800,"y":1040,"width":540,"height":480},
+		{"id":"6fe66adea6631e14","type":"file","file":"Implementación Algoritmos en C/Sorting/BubbleSort/BubbleSort.md","x":2439,"y":940,"width":400,"height":400},
+		{"id":"0fa1f2d8e4dc2666","type":"file","file":"Implementación Algoritmos en C/Sorting/SelectionSort/Selection sort.md","x":3054,"y":1020,"width":500,"height":500},
+		{"id":"ba47435f9971b7eb","type":"file","file":"Implementación Algoritmos en C/Sorting/Heap sort/Heap Sort.md","x":3647,"y":1020,"width":485,"height":500},
+		{
+			"id":"a422c87eddd413ed",
+			"type":"text",
+			"text":"Radix Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":4440,
+			"y":180,
+			"width":260,
+			"height":60
+		},
+		{"id":"9d229e50294cf54d","type":"file","file":"Imagenes/Pasted image 20260916112213.png","x":4240,"y":536,"width":609,"height":184},
+		{"id":"9a5bd4021cbb81f4","type":"file","file":"Imagenes/Pasted image 20260916112246.png","x":4240,"y":793,"width":613,"height":207},
+		{"id":"f9a6a774df7a71f8","type":"file","file":"Imagenes/Pasted image 20260916112157.png","x":4240,"y":280,"width":609,"height":180},
+		{
+			"id":"d6013833dafe1e43",
+			"type":"text",
+			"text":"Heap Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":3780,
+			"y":160,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f8dd9ae855461528",
+			"type":"text",
+			"text":"Counting sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":5210,
+			"y":150,
+			"width":260,
+			"height":60
+		},
+		{"id":"3b8f59f7903df8d5","type":"file","file":"Imagenes/Pasted image 20260916112910.png","x":5040,"y":280,"width":600,"height":180},
+		{"id":"10808dc24f477d1e","type":"file","file":"Imagenes/Pasted image 20260916112930.png","x":5040,"y":536,"width":617,"height":184},
+		{"id":"5f1f3a531ded3ee1","type":"file","file":"Imagenes/Pasted image 20260916112947.png","x":5040,"y":793,"width":615,"height":197},
+		{"id":"1597ceed5b84e4f5","type":"file","file":"Imagenes/Pasted image 20260916110314.png","x":3647,"y":780,"width":485,"height":160},
+		{
+			"id":"ce63daf3a268aeb8",
+			"type":"text",
+			"text":"Insertion Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":1340,
+			"y":200,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"29e1a65d9fa73c10",
+			"type":"text",
+			"text":"Quick Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":720,
+			"y":200,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"99df536ba33c7ddd",
+			"type":"text",
+			"text":"Bit Manipulation",
+			"styleAttributes":{"textAlign":"center"},
+			"x":1040,
+			"y":-1080,
+			"width":260,
+			"height":60
+		},
+		{"id":"4029b0f666c8fd4e","type":"file","file":"Implementación Algoritmos en C/Sorting/Resumen Sorting.md","x":2880,"y":-640,"width":920,"height":400},
+		{"id":"b28aa721052ec4d2","type":"file","file":"Implementación Algoritmos en C/Sorting/CountingSort/Counting Sort.md","x":5071,"y":1120,"width":555,"height":820},
+		{
+			"id":"f7cc973398153946",
+			"type":"text",
+			"text":"Merge Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":1960,
+			"y":180,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"6ea0b9a4fe46cdce",
+			"type":"text",
+			"text":"Buble Sort",
+			"styleAttributes":{"textAlign":"center"},
+			"x":2509,
+			"y":180,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"a7f1268398bbcb09",
+			"type":"text",
+			"text":"# Lineal 1D\n\nEl estado depende de k pasos anteriores\n\n- Fibonacci\n- Climbing Stairs\n- House Robber\n- Coin Change",
+			"styleAttributes":{},
+			"x":6160,
+			"y":110,
+			"width":370,
+			"height":260
+		},
+		{"id":"54330a3fb1a80d7a","type":"file","file":"Imagenes/Pasted image 20260915124748.png","x":1860,"y":294,"width":458,"height":139},
+		{"id":"d96774ee6efebbbc","type":"file","file":"Imagenes/Pasted image 20260915124817.png","x":1860,"y":506,"width":460,"height":136},
+		{"id":"0ad5adf758cd56d3","type":"file","file":"Imagenes/Pasted image 20260916103604.png","x":2380,"y":280,"width":517,"height":153},
+		{"id":"a674652fa3cf2c68","type":"file","file":"Imagenes/Pasted image 20260916103725.png","x":2380,"y":520,"width":517,"height":154},
+		{"id":"b9379d3f71444d2f","type":"file","file":"Imagenes/Pasted image 20260916104248.png","x":3040,"y":280,"width":509,"height":153},
 		{
 			"id":"5d2217bd73f60f18",
 			"type":"text",
@@ -109,66 +217,109 @@
 			"width":320,
 			"height":60
 		},
-		{"id":"4029b0f666c8fd4e","type":"file","file":"Implementación Algoritmos en C/Sorting/Resumen Sorting.md","x":2880,"y":-640,"width":920,"height":400},
-		{
-			"id":"6ea0b9a4fe46cdce",
-			"type":"text",
-			"text":"Buble Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":2509,
-			"y":180,
-			"width":260,
-			"height":60
-		},
-		{"id":"9d229e50294cf54d","type":"file","file":"Imagenes/Pasted image 20260916112213.png","x":4240,"y":536,"width":609,"height":184},
-		{
-			"id":"a422c87eddd413ed",
-			"type":"text",
-			"text":"Radix Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":4440,
-			"y":180,
-			"width":260,
-			"height":60
-		},
-		{"id":"f9a6a774df7a71f8","type":"file","file":"Imagenes/Pasted image 20260916112157.png","x":4240,"y":280,"width":609,"height":180},
-		{"id":"10808dc24f477d1e","type":"file","file":"Imagenes/Pasted image 20260916112930.png","x":5040,"y":536,"width":617,"height":184},
-		{
-			"id":"f8dd9ae855461528",
-			"type":"text",
-			"text":"Counting sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":5210,
-			"y":150,
-			"width":260,
-			"height":60
-		},
-		{"id":"3b8f59f7903df8d5","type":"file","file":"Imagenes/Pasted image 20260916112910.png","x":5040,"y":280,"width":600,"height":180},
-		{"id":"5f1f3a531ded3ee1","type":"file","file":"Imagenes/Pasted image 20260916112947.png","x":5040,"y":793,"width":615,"height":197},
-		{"id":"b28aa721052ec4d2","type":"file","file":"Implementación Algoritmos en C/Sorting/CountingSort/Counting Sort.md","x":5071,"y":1120,"width":555,"height":820},
-		{"id":"d7922db2ca223a94","type":"file","file":"Implementación Algoritmos en C/Sorting/Radix Sort/Radix Sort.md","x":4260,"y":1040,"width":593,"height":560},
-		{"id":"9a5bd4021cbb81f4","type":"file","file":"Imagenes/Pasted image 20260916112246.png","x":4240,"y":793,"width":613,"height":207},
-		{"id":"6fe66adea6631e14","type":"file","file":"Implementación Algoritmos en C/Sorting/BubbleSort/BubbleSort.md","x":2439,"y":940,"width":400,"height":400},
-		{"id":"788c7a88a5bf67a0","type":"file","file":"Imagenes/Pasted image 20260916110134.png","x":3640,"y":280,"width":498,"height":153},
-		{"id":"0ad5adf758cd56d3","type":"file","file":"Imagenes/Pasted image 20260916103604.png","x":2380,"y":280,"width":517,"height":153},
-		{
-			"id":"d6013833dafe1e43",
-			"type":"text",
-			"text":"Heap Sort",
-			"styleAttributes":{"textAlign":"center"},
-			"x":3780,
-			"y":160,
-			"width":260,
-			"height":60
-		},
-		{"id":"4d478111b331c62a","type":"file","file":"Imagenes/Pasted image 20260916110231.png","x":3640,"y":536,"width":497,"height":151},
+		{"id":"08b636c0e574c50b","type":"file","file":"Imagenes/Pasted image 20260916104322.png","x":3040,"y":520,"width":513,"height":154},
+		{"id":"6079b43b9ecd7ac4","type":"file","file":"Imagenes/Pasted image 20260915124839.png","x":1860,"y":674,"width":459,"height":128},
 		{"id":"b709fa4d12e6f0d9","type":"file","file":"Imagenes/Pasted image 20260916104359.png","x":3040,"y":720,"width":528,"height":140},
-		{"id":"1597ceed5b84e4f5","type":"file","file":"Imagenes/Pasted image 20260916110314.png","x":3647,"y":780,"width":485,"height":160},
-		{"id":"ba47435f9971b7eb","type":"file","file":"Implementación Algoritmos en C/Sorting/Heap sort/Heap Sort.md","x":3647,"y":1020,"width":485,"height":500},
-		{"id":"a674652fa3cf2c68","type":"file","file":"Imagenes/Pasted image 20260916103725.png","x":2380,"y":520,"width":517,"height":154},
-		{"id":"b9379d3f71444d2f","type":"file","file":"Imagenes/Pasted image 20260916104248.png","x":3040,"y":280,"width":509,"height":153},
-		{"id":"0fa1f2d8e4dc2666","type":"file","file":"Implementación Algoritmos en C/Sorting/SelectionSort/Selection sort.md","x":3054,"y":1020,"width":500,"height":500},
-		{"id":"08b636c0e574c50b","type":"file","file":"Imagenes/Pasted image 20260916104322.png","x":3040,"y":520,"width":513,"height":154}
+		{
+			"id":"f717e9425cf45369",
+			"type":"text",
+			"text":"# Knapsack(Mochila)\n\nElegir subconjuntos con una restricción de capacidad\n\n- 0/1 Knapsack\n- Subset Sum\n- Partition equal subset sum\n- Unbounded knapsack",
+			"styleAttributes":{},
+			"x":6643,
+			"y":90,
+			"width":365,
+			"height":300
+		},
+		{
+			"id":"a5f8b90dcb402da1",
+			"type":"text",
+			"text":"# Dos secuencias (2D)\nComparar o alinear dos cadenas o arreglos.\n\n- Longest Common Subsequence (LCS)\n- Edit Distance (Levenshtein)\n- Shortest Common Supersequence\n",
+			"styleAttributes":{},
+			"x":7640,
+			"y":90,
+			"width":500,
+			"height":260
+		},
+		{
+			"id":"05da6b8beacf56ec",
+			"type":"text",
+			"text":"# Cuadrículas (_Grids_)\n\nMoverse por una matriz con restricciones.\n\n- Unique Paths\n- Minimum Path Sum\n- Dungeon Game\n- Maximal Square",
+			"styleAttributes":{},
+			"x":8140,
+			"y":90,
+			"width":420,
+			"height":300
+		},
+		{
+			"id":"4235204d4313bda0",
+			"type":"text",
+			"text":"# Intervalos\nResolver para un rango `[i, j]` probando puntos de corte `k`\n\n- Matrix Chain Multiplication\n- Burst Balloons\n- Palindrome Partitioning II",
+			"styleAttributes":{},
+			"x":8560,
+			"y":90,
+			"width":420,
+			"height":300
+		},
+		{
+			"id":"5cf85a8c18a64244",
+			"type":"text",
+			"text":"Dynamic Programming",
+			"styleAttributes":{"textAlign":"center"},
+			"x":6840,
+			"y":-640,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f1b3573115e380f7",
+			"type":"text",
+			"text":"Para dominar la programación dinámica primero hay que estudiar las familias de casos mas importantes porque la mayoria de problemas derivan o son una modificación de estos problemas.\n![[Pasted image 20261120103202.png]]",
+			"styleAttributes":{},
+			"x":6675,
+			"y":-520,
+			"width":590,
+			"height":500
+		},
+		{
+			"id":"6dd467a79a1a80a8",
+			"type":"text",
+			"text":"# Árboles y Grafos\nPD sobre estructuras no lineales (usando DFS o DAGs).\n\n- House Robber III\n- _Diameter of Binary Tree_ \n- _Longest Increasing Path in a Matrix_.",
+			"styleAttributes":{},
+			"x":9120,
+			"y":70,
+			"width":420,
+			"height":300
+		},
+		{
+			"id":"37dd1bc19224825e",
+			"type":"text",
+			"text":"# Bitmask DP\n\nUsar bits para representar subconjuntos pequeños ($N \\le 20$).\n\n- _Traveling Salesperson Problem (TSP)_\n- _Assign Cookies / Tasks_.",
+			"styleAttributes":{},
+			"x":9580,
+			"y":70,
+			"width":380,
+			"height":280
+		},
+		{
+			"id":"ba4c68b8ec3e2006",
+			"type":"text",
+			"text":"aplicando el enfoque _bottom-up_ (tabulación) para lograr una complejidad temporal de O(n) y evitar cálculos repetidos.\n\n```java\n\npublic class FibonacciDP {\n\n    public static long fibonacci(int n) {\n        if (n <= 1) {\n            return n;\n        }\n\n        // Tabla para guardar los subproblemas resueltos\n        long[] dp = new long[n + 1];\n        dp[0] = 0;\n        dp[1] = 1;\n\n        // Llenado de la tabla de abajo hacia arriba (Bottom-Up)\n        for (int i = 2; i <= n; i++) {\n            dp[i] = dp[i - 1] + dp[i - 2];\n        }\n\n        return dp[n];\n    }\n\n    public static void main(String[] args) {\n        int n = 10;\n        System.out.println(\"Fibonacci de \" + n + \" es: \" + fibonacci(n)); // Salida: 55\n    }\n}\n\n```\n",
+			"styleAttributes":{},
+			"x":5843,
+			"y":544,
+			"width":800,
+			"height":695
+		},
+		{
+			"id":"b2dc8477a800c6a1",
+			"type":"text",
+			"text":"mediante una matriz bidimensional (_bottom-up_) que evalúa el valor máximo posible para cada capacidad y elemento\n\n```java\npublic class Knapsack01 {\n\n    public static int knapsack(int W, int[] pesos, int[] valores, int n) {\n        // Tabla DP: dp[i][w] guarda el valor máximo con los primeros i objetos y capacidad w\n        int[][] dp = new int[n + 1][W + 1];\n\n        for (int i = 1; i <= n; i++) {\n            for (int w = 0; w <= W; w++) {\n                // Si el objeto actual (i - 1) cabe en la capacidad w\n                if (pesos[i - 1] <= w) {\n                    int incluir = valores[i - 1] + dp[i - 1][w - pesos[i - 1]];\n                    int excluir = dp[i - 1][w];\n                    dp[i][w] = Math.max(incluir, excluir);\n                } else {\n                    // No cabe, mantenemos el mejor valor sin este objeto\n                    dp[i][w] = dp[i - 1][w];\n                }\n            }\n        }\n\n        return dp[n][W];\n    }\n\n    public static void main(String[] args) {\n        int[] valores = {60, 100, 120};\n        int[] pesos = {10, 20, 30};\n        int capacidad = 50;\n        int n = valores.length;\n\n        System.out.println(\"Valor máximo en mochila: \" + knapsack(capacidad, pesos, valores, n)); // Salida: 220\n    }\n}\n\n\n\n```\n",
+			"styleAttributes":{},
+			"x":6675,
+			"y":544,
+			"width":800,
+			"height":880
+		}
 	],
 	"edges":[
 		{
@@ -529,6 +680,123 @@
 			"fromNode":"80f1ea22c84eb37b",
 			"fromSide":"bottom",
 			"toNode":"48fc974154167c64",
+			"toSide":"top"
+		},
+		{
+			"id":"fcd22a28527baf18",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"7b117623e2730b27",
+			"fromSide":"bottom",
+			"toNode":"d67ee1b325ec5628",
+			"toSide":"top"
+		},
+		{
+			"id":"14740a479745480d",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"2089fb5f5cbb2b91",
+			"fromSide":"bottom",
+			"toNode":"7b117623e2730b27",
+			"toSide":"top"
+		},
+		{
+			"id":"82c8a3dc4bc4dea7",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"d67ee1b325ec5628",
+			"fromSide":"bottom",
+			"toNode":"17a8be8bd66e4b8b",
+			"toSide":"top"
+		},
+		{
+			"id":"824ab56bd80dd8f1",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"5cf85a8c18a64244",
+			"fromSide":"bottom",
+			"toNode":"f1b3573115e380f7",
+			"toSide":"top"
+		},
+		{
+			"id":"bc2aa52b8ee96bda",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"a7f1268398bbcb09",
+			"toSide":"top"
+		},
+		{
+			"id":"fd79a37212b48dd3",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"a5f8b90dcb402da1",
+			"toSide":"top"
+		},
+		{
+			"id":"d42ee2b45ed3832b",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"05da6b8beacf56ec",
+			"toSide":"top"
+		},
+		{
+			"id":"f5d3510087dfd675",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"4235204d4313bda0",
+			"toSide":"top"
+		},
+		{
+			"id":"d0be992a02458c2b",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"6dd467a79a1a80a8",
+			"toSide":"top"
+		},
+		{
+			"id":"95a18f90bf736630",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"37dd1bc19224825e",
+			"toSide":"top"
+		},
+		{
+			"id":"646eefa17a198a3a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f1b3573115e380f7",
+			"fromSide":"bottom",
+			"toNode":"f717e9425cf45369",
+			"toSide":"top"
+		},
+		{
+			"id":"1e10442448a5ae77",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"a7f1268398bbcb09",
+			"fromSide":"bottom",
+			"toNode":"ba4c68b8ec3e2006",
+			"toSide":"top"
+		},
+		{
+			"id":"f6f6b6f98d133f45",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"f717e9425cf45369",
+			"fromSide":"bottom",
+			"toNode":"b2dc8477a800c6a1",
 			"toSide":"top"
 		}
 	],
