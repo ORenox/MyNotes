@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "MCP/MCP.md",
+                "file": "Hacking/Docker Labs/Comandos útiles.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MCP"
+              "title": "Comandos útiles"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "puertos",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -202,11 +202,11 @@
       "mermaid-tools:Open Mermaid Toolbar": false
     }
   },
-  "active": "c6af030acc39f158",
+  "active": "7f7bc533f045087a",
   "lastOpenFiles": [
+    "MCP/MCP.md",
     "Pasted image 20261205214654.png",
     "Recursos importantes.md",
-    "MCP/MCP.md",
     "MCP",
     "Pasted image 20261205000559.png",
     "FeedBack.md",
@@ -250,7 +250,6 @@
     "Imagenes/Pasted image 20261011183027.png",
     "Imagenes/Pasted image 20261011183017.png",
     "Imagenes/Pasted image 20261011180336.png",
-    "Imagenes/Pasted image 20261011180313.png",
     "Estructuras de Datos/Estructuras de datos.canvas",
     "Sin título 1.canvas"
   ]

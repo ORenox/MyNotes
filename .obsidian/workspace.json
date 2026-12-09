@@ -11,17 +11,14 @@
             "id": "5ef4a40e1375235b",
             "type": "leaf",
             "state": {
-              "type": "canvas",
+              "type": "markdown",
               "state": {
-                "file": "AbdulBari/Algoritmos Canvas.canvas",
-                "viewState": {
-                  "x": 3453.796902827646,
-                  "y": 670.3832641407533,
-                  "zoom": -1.7297659416660056
-                }
+                "file": "Caracteristicas de mi cachyOS.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-layout-dashboard",
-              "title": "Algoritmos Canvas"
+              "icon": "lucide-file",
+              "title": "Caracteristicas de mi cachyOS"
             }
           }
         ]
@@ -49,7 +46,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Explorador de archivos"
+              "title": "Files"
             }
           },
           {
@@ -58,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "puertos",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -66,7 +63,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Buscar"
+              "title": "Search"
             }
           },
           {
@@ -176,17 +173,26 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Abrir selector rápido": false,
-      "graph:Abrir vista gráfica": false,
-      "canvas:Crear nuevo lienzo": false,
-      "daily-notes:Abrir la nota de hoy": false,
-      "templates:Insertar plantilla": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
     }
   },
   "active": "5ef4a40e1375235b",
   "lastOpenFiles": [
+    "Borrar Designer.md",
+    "Caracteristicas de mi cachyOS.md",
+    "Pasted image 20261206210049.png",
+    "Puertos.md",
+    "AbdulBari/Backend/B-Pasos/Paso 2.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/iMPORTANTE.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/Comandos para administrar servidores.md",
+    "ClasesProgra/Puertos Redes y Protocolos de comunicación/¿Cuántos puertos existen?.md",
+    "AbdulBari/Algoritmos Canvas.canvas",
     "Candidate key vs Super key.md",
     "Comandos para inspeccionar discos.md",
     "Configurar Atajos de Teclado.md",
@@ -198,17 +204,14 @@
     "Pasted image 20261108152318.png",
     "Pasted image 20261108152429.png",
     "Protocolos Industriales de comunicación.md",
-    "Puertos.md",
     "Que es el EC.md",
     "RUST.md",
     "WEBTOP.md",
     "PY HOLE.md",
     "ClasesProgra/Puertos Redes y Protocolos de comunicación/Montar interfaz ip en linux.md",
     "ClasesProgra/Puertos Redes y Protocolos de comunicación/Ejercicio con SSH.md",
-    "ClasesProgra/Puertos Redes y Protocolos de comunicación/Comandos para administrar servidores.md",
     "ClasesProgra/Puertos Redes y Protocolos de comunicación/awk.md",
     "ClasesProgra/Puertos Redes y Protocolos de comunicación/0.0.0.0.md",
-    "ClasesProgra/Puertos Redes y Protocolos de comunicación/¿Cuántos puertos existen?.md",
     "AbdulBari/Análisis de Algoritmos/Decreasing Functions.md",
     "ClasesProgra/Bienvenido.md",
     "ClasesProgra",
@@ -220,9 +223,6 @@
     "Sin nombre 1",
     "Sin nombre",
     "Introducción a Rust.md",
-    "Util/Tablet como pizarra virtual.md",
-    "Util/Cambiar fondo de pantalla.md",
-    "Util/Comandos para fan(Ventilador).md",
     "Util"
   ]
 }
